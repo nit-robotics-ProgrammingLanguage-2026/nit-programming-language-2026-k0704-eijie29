@@ -1,0 +1,13 @@
+schema: "classroom50/repo-config/v1"
+classroom: "nit-programming-language-2026"
+assignment: "k0704"
+secret: "nmm2dsr0"
+owner:
+  username: "Eijie29"
+  id: 337917477
+  accepted_at: "2026-12-06T12:32:23Z"
+source:
+  owner: "nit-robotics-ProgrammingLanguage-2026"
+  owner_id: 326343566
+  repo: "template-task0704-reverse_static"
+  branch: "main"
